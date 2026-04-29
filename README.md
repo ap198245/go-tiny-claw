@@ -83,7 +83,8 @@ go run main.go
 ```
 
 ## 配置
-
+安装阿里云百炼平台的 Go 语言 SDK
+go get github.com/aliyun/alibabacloud-bailian-go-sdk
 ### 大模型配置
 
 在运行前，需要配置大模型 API 密钥：
